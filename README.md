@@ -5,4 +5,4 @@ This project was built as part of a class project at Columbia University Structu
 
 For an understanding of the theory behind the pricing model, see the attached paper. 
 
-The work is entirely my own, however, the data is not, hence, I won't be able to share the data. Anyone with access to Bloomberg and LSEG may reproduce the results.
+The work is entirely my own, however, the data is not, hence, I won't be able to share the data. Anyone with access to Bloomberg and LSEG may reproduce the results. The data necessary is in the report.
